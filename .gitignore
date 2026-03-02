@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Data
+data/
+*.db
+
+# Environment variables
+.env
+config/.env
+
+# macOS
+.DS_Store
+
+# Audio files
+*.wav
+*.mp3
+
+# Screenshots (but allow assets/)
+*.png
+*.jpg
+!assets/
+!assets/**
+
+# Models (too large for git)
+models/
+*.pt
+*.bin
+*.safetensors
+
+# Temporary
+tmp/
+temp/

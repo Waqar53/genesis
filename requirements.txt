@@ -1,0 +1,65 @@
+# Core dependencies
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+loguru>=0.7.2
+rich>=13.7.0
+
+# Voice - Speech to Text
+openai-whisper>=20231117
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.14
+
+# Voice - Text to Speech
+edge-tts>=6.1.9
+pyttsx3>=2.90
+
+# Voice - Wake Word & Audio
+pvporcupine>=3.0.0
+webrtcvad>=2.0.10
+noisereduce>=3.0.0
+numpy>=1.24.0
+sounddevice>=0.4.6
+soundfile>=0.12.1
+
+# AI - Local LLM
+ollama>=0.1.6
+
+# AI - Cloud Fallback (FREE tier)
+groq>=0.4.0
+
+# Vision - Screen Understanding  
+Pillow>=10.1.0
+opencv-python>=4.8.1
+easyocr>=1.7.0
+pytesseract>=0.3.10
+
+# Vision - AI Model
+transformers>=4.36.0
+torch>=2.1.0
+accelerate>=0.25.0
+
+# Computer Control
+pyautogui>=0.9.54
+keyboard>=0.13.5
+mouse>=0.7.1
+pynput>=1.7.6
+
+# Browser Automation
+playwright>=1.40.0
+
+# Memory & Embeddings
+chromadb>=0.4.18
+sentence-transformers>=2.2.2
+
+# System
+psutil>=5.9.6
+requests>=2.31.0
+aiohttp>=3.9.1
+
+# Platform specific (uncomment as needed)
+# pywin32>=306        # Windows
+# pyobjc>=10.0        # macOS
+
+# Testing
+pytest>=7.4.3
+pytest-asyncio>=0.21.1

@@ -1,0 +1,42 @@
+# GENESIS Configuration
+
+voice:
+  wake_word: "jarvis"
+  stt_model: "base"  # tiny, base, small, medium, large
+  stt_device: "auto"  # auto, cuda, cpu
+  tts_provider: "edge"  # edge, coqui, pyttsx3
+  tts_voice: "en-US-GuyNeural"
+  language: "en"
+  noise_reduction: true
+
+ai:
+  provider: "ollama"  # ollama, groq
+  ollama_model: "llama3.1:8b"
+  groq_model: "llama-3.1-70b-versatile"
+  temperature: 0.1
+  max_tokens: 2000
+  
+vision:
+  provider: "moondream"  # moondream, llava
+  model: "vikhyatk/moondream2"
+  ocr_engine: "easyocr"  # easyocr, tesseract
+
+execution:
+  human_like_delays: true
+  min_delay: 0.1
+  max_delay: 0.5
+  screenshot_on_error: true
+  max_retries: 3
+
+memory:
+  vector_db: "chromadb"
+  embedding_model: "all-MiniLM-L6-v2"
+  memory_path: "./data/memory"
+  max_short_term: 50
+
+security:
+  require_confirmation:
+    - delete_files
+    - system_commands
+    - send_money
+  audit_log: true
